@@ -1,4 +1,5 @@
 Welcome to the bookshare wiki!
+Link doc: https://docs.google.com/document/d/1fGT5dE9ULTfp8GwbLceMihEL6PdhDhGdyzmQQOU8Orw/edit?usp=sharing
 Web cho thuê sách
 - Deadline: 12/6/2023
 - MVP (Minimum Viable Project): 26/5/2023
