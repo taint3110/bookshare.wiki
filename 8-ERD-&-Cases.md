@@ -26,6 +26,8 @@
 * Sau khi trả sách thì sao
 * Sách quá hạn nhưng chưa được trả thì sao
 
+| Xác nhận thuê | Books(id, price, availableStartDate, bookStatus), Order(*), User(email, firstName, lastName, phoneNumber) | Sau khi người dùng nhấn thuê sách, một đối tượng Order sẽ được khởi tạo với status là NEW, có các khóa ngoại userID tham chiếu đến User và BooksList chứa các id tham chiếu các Books. Tính tổng giá đơn thuê - totalPrice dựa trên price. Lưu thời hạn thuê sách vào rentLength; cập nhật trường availableStartDate và bookStatus của các sách trong BooksList. Sau khi tạo xong, gửi mail thông báo đến người dùng, nếu họ  | 5, 7 |
+
 ### Xử lí các quyển sách giống nhau như thế nào:
 ### Xử lí 1 quyển sách trong cùng series như thế nào
 | Case | Entities | Solution | User Stories |
@@ -35,9 +37,6 @@
 
 
 ### Các tác vụ quản lí sách
-* Filter các sách bị cũ, bị hỏng, mới, bị mất
-* Sách hỏng khi khách trả, làm cách nào để cập condition của sách khi khách hàng trả sách
-
 | Case | Entities | Solution | User Stories |
 |-------| :--: |-------------|     :---:    |
 | Filter các sách bị cũ, bị hỏng, mới, bị mất | Book (id, bookConditio, updatedAt) | get ra bookCondition match với condition muốn filter | 8 |
