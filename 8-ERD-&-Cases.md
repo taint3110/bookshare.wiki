@@ -31,8 +31,7 @@
 | Case | Entities | Solution | User Stories |
 |-------| :--: |-------------|     :---:    |
 | Xử lí các quyển sách giống nhau như thế nào: | Book (id, title) | Mỗi cuốn sách là 1 document trong collection Book. Khi cần tính số lượng của các cuốn sách giống nhau, ta sẽ mapping để lấy ra các cuốn sách có title và author giống nhau | 2 |
-| Xử lí 1 quyển sách trong cùng series như thế nào | Book (id, title, seriesId), Series (id, title) | 
-Mỗi book nếu thuộc về series sẽ lưu seriesId đó vào document book đó. Khi cần filter theo seríies, dùng field id của series để lookup tới bảng book để map ra các book có seriesId trùng với id của series | 1 |
+| Xử lí 1 quyển sách trong cùng series như thế nào | Book (id, title, seriesId), Series (id, title) | Mỗi book nếu thuộc về series sẽ lưu seriesId đó vào document book đó. Khi cần filter theo seríies, dùng field id của series để lookup tới bảng book để map ra các book có seriesId trùng với id của series | 1 |
 
 
 ### Các tác vụ quản lí sách
