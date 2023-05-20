@@ -2,6 +2,7 @@
 <img width="212" alt="image" src="https://github.com/taint3110/bookshare/assets/95479371/fae78233-01b1-4882-8a04-052784bfa508">
 
 ## User Stories
+### Book
 * Là một Cusstomer, tôi muốn biết một quyển sách có là một phần của một bộ sách nhiều tập hay không, để tôi có thể tìm thuê các phần khác. (1)
 * Là một Customer, tôi muốn tìm kiếm sách theo tên, tác giả, hoặc thể loại, để tôi có thể dễ dàng tìm kiếm những gì tôi muốn. (2)
 * Là một Customer, tôi muốn xem thông tin chi tiết của từng quyển sách, bao gồm ảnh bìa, mô tả và giá thuê, để tôi có thể quyết định nên thuê quyển nào. (3)
@@ -16,6 +17,16 @@
 * Là một Admin, tôi muốn ai là người thực hiển những thay đổi trên các đối tượng như tạo, xóa, sửa và thời điểm thực hiện để tôi có thể truy vấn trách nhiệm khi cần thiết (12)
 * Là một Admin, tôi muốn xem báo cáo hoạt động của cửa hàng ví dụ: sách nào phổ biến nhất, khách hàng nào thuê nhiều sách nhất. (13)
 * Là một Admin, tôi muốn có chương trình giảm giá thuê sách để có thể thu hút khách hàng. (14)
+### Order
+* Là một Staff, tôi muốn xem danh sách các Order sách và chi tiết từng order để tôi có thể chuẩn bị sách cho khách hàng đến nhận. (1)
+* Là một Staff, tôi muốn đánh dấu một Order là "ready" để khách hàng biết họ có thể đến nhận đơn họ đã đặt. (2)
+* Là một Staff, tôi muốn cập nhật Order "done" khi Customer thanh toán và nhận được sách. (3)
+* Là một Staff, tôi muốn cập nhật Order "failed" khi Order không được thanh toán. (4)
+* Là một Staff, tôi muốn cập nhật Order "returned" khi Customer trả lại sách đúng hạn. (5)
+* Là một Staff, tôi muốn cập nhật Order "refunded" khi Customer thấy sách dởm và trả lại trong 3 ngày. (6)
+* Là một Staff, tôi muốn cập nhật Order "overdue" khi Customer không trả sách thời hạn (7)
+* Là một Admin, tôi cũng làm được những gì Staff làm được (8)
+* Là một khách hàng, tôi muốn đặt sách thuê online, để tôi có thể giành trước những quyển tôi muốn thuê và nhận sách tại cửa hàng khi tôi có thời gian. (9)
 
 ## Các case cần xử lý;
 ### Quá trình thuê sách như thế nào? (Ở trang cart)
