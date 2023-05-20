@@ -41,4 +41,4 @@
 | Case | Entities | Solution | User Stories |
 |-------| :--: |-------------|     :---:    |
 | Filter các sách bị cũ, bị hỏng, mới, bị mất | Book (id, bookCondition) | get ra bookCondition match với condition muốn filter | 8 |
-| Sách hỏng khi khách trả, làm cách nào biết được khách hàng nào làm hỏng sách. | Order (id, bookList, userId), Book (id, title, seriesId, userId), User (id, title) | Từ userId map tới bảng Order để get ra bookList của order, từ các bookId trong bookList sẽ cập nhật được bookCondition của các quyển scsh theo id | 1 |
+| Sách hỏng khi khách trả, làm cách nào biết được khách hàng nào làm hỏng sách. | Order (id, bookList, userId), Book (id, title, seriesId, userId), User (id, title) | Từ userId map tới bảng Order để get ra bookList của order, từ các bookId trong bookList sẽ cập nhật được bookCondition của các quyển scsh theo id | 8 |
