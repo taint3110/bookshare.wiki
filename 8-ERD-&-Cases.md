@@ -35,6 +35,10 @@
 
 
 ### Các tác vụ quản lí sách
-* Sách vừa nhập về, cập nhật thông tin như thế nào.
-* Sách cũ bị hỏng, cập nhật thông tin để biết sách bị hỏng.
-* Sách hỏng khi khách trả, làm cách nào biết được khách hàng nào làm hỏng sách.
+* Filter các sách bị cũ, bị hỏng, mới, bị mất
+* Sách hỏng khi khách trả, làm cách nào để cập condition của sách khi khách hàng trả sách
+
+| Case | Entities | Solution | User Stories |
+|-------| :--: |-------------|     :---:    |
+| Filter các sách bị cũ, bị hỏng, mới, bị mất | Book (id, bookCondition) | get ra bookCondition match với condition muốn filter | 8 |
+| Sách hỏng khi khách trả, làm cách nào biết được khách hàng nào làm hỏng sách. | Order (id, bookList, userId), Book (id, title, seriesId, userId), User (id, title) | Từ userId map tới bảng Order để get ra bookList của order, từ các bookId trong bookList sẽ cập nhật được bookCondition của các quyển scsh theo id | 1 |
