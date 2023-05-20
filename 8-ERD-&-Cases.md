@@ -36,12 +36,12 @@
 ### Xử lí 1 quyển sách trong cùng series như thế nào
 | Case | Entities | Solution | User Stories |
 |-------| :--: |-------------|     :---:    |
-| Xử lí các quyển sách giống nhau như thế nào: | Book (id, title) | Mỗi cuốn sách là 1 document trong collection Book. Khi cần tính số lượng của các cuốn sách giống nhau, ta sẽ mapping để lấy ra các cuốn sách có title và author giống nhau | 2 |
-| Xử lí 1 quyển sách trong cùng series như thế nào | Book (id, title, seriesId), Series (id, title) | Mỗi book nếu thuộc về series sẽ lưu seriesId đó vào document book đó. Khi cần filter theo seríies, dùng field id của series để lookup tới bảng book để map ra các book có seriesId trùng với id của series | 1 |
+| Xử lí các quyển sách giống nhau như thế nào: | Book (id, title) | Mỗi cuốn sách là 1 document trong collection Book. Khi cần tính số lượng của các cuốn sách giống nhau, ta sẽ mapping để lấy ra các cuốn sách có title và author giống nhau | 2 (Book) |
+| Xử lí 1 quyển sách trong cùng series như thế nào | Book (id, title, seriesId), Series (id, title) | Mỗi book nếu thuộc về series sẽ lưu seriesId đó vào document book đó. Khi cần filter theo seríies, dùng field id của series để lookup tới bảng book để map ra các book có seriesId trùng với id của series | 1 (Book)|
 
 
 ### Các tác vụ quản lí sách
 | Case | Entities | Solution | User Stories |
 |-------| :--: |-------------|     :---:    |
-| Filter các sách bị cũ, bị hỏng, mới, bị mất | Book (id, bookConditio, updatedAt) | get ra bookCondition match với condition muốn filter | 8 |
-| Sách hỏng khi khách trả, làm cách nào biết được khách hàng nào làm hỏng sách. | Order (id, bookList, userId), Book (id, title, seriesId, userId), User (id, title) | Từ userId map tới bảng Order để get ra bookList của order, từ các bookId trong bookList sẽ cập nhật được bookCondition, updatedAt của các quyển scsh theo id | 8 |
+| Filter các sách bị cũ, bị hỏng, mới, bị mất | Book (id, bookConditio, updatedAt) | get ra bookCondition match với condition muốn filter | 8 (Book) |
+| Sách hỏng khi khách trả, làm cách nào biết được khách hàng nào làm hỏng sách. | Order (id, bookList, userId), Book (id, title, seriesId, userId), User (id, title) | Từ userId map tới bảng Order để get ra bookList của order, từ các bookId trong bookList sẽ cập nhật được bookCondition, updatedAt của các quyển scsh theo id | 8 (Book)|
