@@ -26,7 +26,11 @@
 * Sau khi trả sách thì sao
 * Sách quá hạn nhưng chưa được trả thì sao
 
-| Xác nhận thuê | Books(id, price, availableStartDate, bookStatus), Order(*), User(email, firstName, lastName, phoneNumber) | Sau khi người dùng nhấn thuê sách, một đối tượng Order sẽ được khởi tạo với status là NEW, có các khóa ngoại userID tham chiếu đến User và BooksList chứa các id tham chiếu các Books. Tính tổng giá đơn thuê - totalPrice dựa trên price. Lưu thời hạn thuê sách vào rentLength; cập nhật trường availableStartDate và bookStatus của các sách trong BooksList. Sau khi tạo xong, gửi mail thông báo đến người dùng, nếu họ  | 5, 7 |
+| Case | Entities | Solution | User Stories |
+|-------| :--: |-------------|     :---:    |
+| Cung cấp thông tin | Order(id, rentLength), User(email, firstName, lastName, phoneNumber) | Người dùng sẽ nhập (hoặc để mặc định theo tên tài khoản User) các thông tin như email (để xác nhận đơn thuê), họ và tên, số điện thoại (không bắt buộc), thời gian thuê sách. | 9 |
+| Xác nhận thuê | Books(id, price, availableStartDate, bookStatus), Order(*), User(email, firstName, lastName, phoneNumber) | Sau khi người dùng nhấn thuê sách, một đối tượng Order sẽ được khởi tạo với status là NEW, có các khóa ngoại userID tham chiếu đến User và BooksList chứa các id tham chiếu các Books. Tính tổng giá đơn thuê - totalPrice dựa trên price. Lưu thời hạn thuê sách vào rentLength; cập nhật trường availableStartDate và bookStatus của các sách trong BooksList. Sau khi tạo xong, gửi mail thông báo đến người dùng, nếu họ phản hồi không phải họ đặt họăc muốn hủy đơn thì chuyển status sang | 5, 7 |
+
 
 ### Xử lí các quyển sách giống nhau như thế nào:
 ### Xử lí 1 quyển sách trong cùng series như thế nào
