@@ -1,5 +1,4 @@
-<img width="539" alt="image" src="https://github.com/taint3110/bookshare/assets/95479371/0ab145dc-4961-4555-928a-bcea2ecae283">
-<img width="212" alt="image" src="https://github.com/taint3110/bookshare/assets/95479371/fae78233-01b1-4882-8a04-052784bfa508">
+<img width="412" alt="image" src="https://github.com/taint3110/bookshare/assets/95479371/78c9ea83-3cf3-43db-a98f-7bdad6d57c1c">
 
 ## User Stories
 ### Book
