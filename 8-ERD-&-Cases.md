@@ -1,31 +1,5 @@
+## ERD
 <img width="412" alt="image" src="https://github.com/taint3110/bookshare/assets/95479371/78c9ea83-3cf3-43db-a98f-7bdad6d57c1c">
-
-## User Stories
-### Book
-* Là một Cusstomer, tôi muốn biết một quyển sách có là một phần của một bộ sách nhiều tập hay không, để tôi có thể tìm thuê các phần khác. (1)
-* Là một Customer, tôi muốn tìm kiếm sách theo tên, tác giả, hoặc thể loại, để tôi có thể dễ dàng tìm kiếm những gì tôi muốn. (2)
-* Là một Customer, tôi muốn xem thông tin chi tiết của từng quyển sách, bao gồm ảnh bìa, mô tả và giá thuê, để tôi có thể quyết định nên thuê quyển nào. (3)
-* Là một Customer, tôi muốn biết tôi có thể thuê một quyển sách miễn phí với bao nhiêu điểm thưởng để tôi có thể dành dụm một cách hợp lí. (4)
-* Là một Customer, tôi muốn biết một quyển sách đã bị thuê sẽ bị thuê đến bao giờ để tôi có thể quay lại thuê khi sách được trả. (5)
-* Là một nhân viên, tôi muốn đánh dấu các quyển sách đã bị thuê để khách hàng biết những quyển không thuê được. (6)
-* Là một Staff, tôi muốn đánh dấu các quyển sách đã bị thuê để khách hàng biết những quyển không thuê được. (7)
-* Là một Staff, tôi muốn đánh dấu trạng thái các quyển sách (mới, hỏng,...) để tôi có thể thay mới khi cần thiết. (8)
-* Là một Staff, tôi muốn xem được các quyển sách có thể thuê được trong kho, để tôi có thể đảm bảo rằng cửa hàng có đủ các bản copy của sách trong kho. (9)
-* Là một Staff, tôi muốn áp dụng điểm thưởng để khách hàng có thể thuê sách một cách miễn phí. (10)
-* Là một Admin, tôi muốn xem, thêm, chỉnh sửa, xoá các quyển sách. (11)
-* Là một Admin, tôi muốn ai là người thực hiển những thay đổi trên các đối tượng như tạo, xóa, sửa và thời điểm thực hiện để tôi có thể truy vấn trách nhiệm khi cần thiết (12)
-* Là một Admin, tôi muốn xem báo cáo hoạt động của cửa hàng ví dụ: sách nào phổ biến nhất, khách hàng nào thuê nhiều sách nhất. (13)
-* Là một Admin, tôi muốn có chương trình giảm giá thuê sách để có thể thu hút khách hàng. (14)
-### Order
-* Là một Staff, tôi muốn xem danh sách các Order sách và chi tiết từng order để tôi có thể chuẩn bị sách cho khách hàng đến nhận. (1)
-* Là một Staff, tôi muốn đánh dấu một Order là "ready" để khách hàng biết họ có thể đến nhận đơn họ đã đặt. (2)
-* Là một Staff, tôi muốn cập nhật Order "done" khi Customer thanh toán và nhận được sách. (3)
-* Là một Staff, tôi muốn cập nhật Order "failed" khi Order không được thanh toán. (4)
-* Là một Staff, tôi muốn cập nhật Order "returned" khi Customer trả lại sách đúng hạn. (5)
-* Là một Staff, tôi muốn cập nhật Order "refunded" khi Customer thấy sách dởm và trả lại trong 3 ngày. (6)
-* Là một Staff, tôi muốn cập nhật Order "overdue" khi Customer không trả sách thời hạn (7)
-* Là một Admin, tôi cũng làm được những gì Staff làm được (8)
-* Là một khách hàng, tôi muốn đặt sách thuê online, để tôi có thể giành trước những quyển tôi muốn thuê và nhận sách tại cửa hàng khi tôi có thời gian. (9)
 
 
 
